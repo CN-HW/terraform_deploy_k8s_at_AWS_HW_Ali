@@ -1,0 +1,12 @@
+# AWS 凭据（不要提交 terraform.tfvars 到 git）
+aws_access_key = "AKIAxxxxxxxxxxxxxxxx"
+aws_secret_key = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+# 可选：覆盖默认值
+# region               = "ap-northeast-1"
+# cluster_name         = "eks-multi-cloud-demo"
+# kubernetes_version   = "1.29"
+# vpc_cidr             = "10.0.0.0/16"
+# node_count           = 3
+# node_instance_type   = "t3.medium"
+# environment          = "dev"
