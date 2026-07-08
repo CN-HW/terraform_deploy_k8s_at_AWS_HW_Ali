@@ -1,0 +1,17 @@
+# 华为云凭据（不要提交 terraform.tfvars 到 git）
+hw_access_key = "HWYAKEXXXXXXXXXXXXXXXX"
+hw_secret_key = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+# 可选：覆盖默认值
+# region                = "cn-north-4"
+# cluster_name          = "cce-multi-cloud-demo"
+# kubernetes_version    = "v1.29"
+# flavor_id             = "cce.s1.small"
+# container_network_type = "overlay_l2"
+# vpc_cidr              = "192.168.0.0/16"
+# subnet_cidr           = "192.168.0.0/20"
+# node_count            = 3
+# node_flavor_id        = "s6.medium.2"
+
+# SSH 公钥（用于登录 CCE 节点）
+ssh_public_key = "ssh-ed25519 AAAAxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx your_email@example.com"
