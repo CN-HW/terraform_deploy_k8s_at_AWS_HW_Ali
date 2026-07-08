@@ -1,0 +1,2 @@
+# terraform_deploy_k8s_at_AWS_HW_Ali
+使用terraform脚本，在aws，华为云，阿里云上启动一个k8s集群
