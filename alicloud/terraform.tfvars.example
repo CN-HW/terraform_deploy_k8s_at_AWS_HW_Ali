@@ -1,0 +1,18 @@
+# 阿里云凭据（不要提交 terraform.tfvars 到 git）
+ali_access_key = "LTAIxxxxxxxxxxxxxxxx"
+ali_secret_key = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+# 可选：覆盖默认值
+# region             = "cn-hangzhou"
+# cluster_name       = "ack-multi-cloud-demo"
+# kubernetes_version = "1.29.1-aliyun.1"
+# cluster_spec       = "ack.pro.small"
+# vpc_cidr           = "172.16.0.0/16"
+# vswitch_cidrs      = ["172.16.0.0/20", "172.16.16.0/20"]
+# pod_cidr           = "10.244.0.0/16"
+# service_cidr       = "172.21.0.0/20"
+# node_count         = 3
+# node_instance_type = "ecs.c6.large"
+
+# SSH 公钥
+ssh_public_key = "ssh-ed25519 AAAAxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx your_email@example.com"
